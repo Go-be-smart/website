@@ -13,8 +13,8 @@
       "exploreProduct": "Explore the product"
     },
     "closing": {
-      "title": "Make heat pumps work",
-      "description": "Want to know what Go be Smart can do for your heat pumps? Schedule a demo."
+      "title": "Make your heat pumps perform",
+      "description": "Want to know what Go be Smart can do for your heat pumps?"
     },
     "footer": {
       "navigation": "Navigation",
@@ -50,7 +50,7 @@
       "description": "The heat pump management platform with the intelligence built in: problem detection, maintenance management, automated commissioning, and smart control. Lower maintenance costs, better performance."
     },
     "hero": {
-      "title": "Healthy heat pumps, happy homes",
+      "title": "Automated heat pump management",
       "description": "Go be Smart keeps every heat pump tuned, detects problems before anyone notices, and turns maintenance into a plan.",
       "cards": {
         "alert": "Low water pressure",
@@ -91,7 +91,7 @@
       "statement": {
         "lead": "The energy transition needs heat pumps.",
         "middle": "But the expertise to run them well is scarce. Energy gets wasted and maintenance costs spiral.",
-        "punch": "We put you in control."
+        "punch": "We put you in charge."
       }
     },
     "pricing": {
@@ -118,21 +118,21 @@
     },
     "hero": {
       "title": "The smartest way to manage heat pumps",
-      "description": "One platform for all your heat pumps, with the intelligence built in. Go be Smart connects to your devices and turns live data into action: settings tuned remotely, problems detected and diagnosed early, maintenance planned before anyone calls. We make them smart; you get heat pumps that just work."
+      "description": "One platform for all your heat pumps, with the intelligence built in. Go be Smart connects to your devices and turns live data into action: settings tuned remotely, problems diagnosed early, maintenance planned before anyone calls. More control, faster results, lower costs."
     },
     "features": {
       "commissioning": {
         "title": "Automated commissioning",
-        "description": "Settings tuned remotely and automatically after installation, and continuously optimised as required. No second site visit to get the settings right.",
+        "description": "Heat pumps commissioned automatically and remotely, then fine-tuned as required. No more second visit to get the settings right.",
         "bullets": [
-          "Remote initial commissioning",
-          "Continuous re-commissioning as conditions change",
-          "Settings history per device"
+          "Control settings remotely",
+          "Suggestions for better performance",
+          "Settings history per heat pump"
         ]
       },
       "monitoring": {
         "title": "Problem detection & maintenance",
-        "description": "Live performance data across your whole fleet, problems detected before anyone notices, and maintenance turned into a plan: when to go where and what to do.",
+        "description": "Live performance data across your fleet, problems detected before anyone notices, and maintenance turned into a clear plan.",
         "bullets": [
           "Full fleet overview with tickets and locations",
           "Automatic problem detection and diagnosis",
@@ -141,27 +141,27 @@
       },
       "control": {
         "title": "Smart control",
-        "description": "Steer heat pumps on energy prices, capacity tariffs, and solar self-use.",
+        "description": "Save on energy costs and reduce carbon emissions without compromising comfort",
         "bullets": [
           "Price and capacity-tariff optimisation",
-          "Solar self-consumption",
+          "Maximize solar self-consumption",
           "Prevent grid congestion and reduce peak load"
         ]
       },
       "ai": {
         "title": "Agentic support",
-        "description": "AI agents grounded in the live data of the exact device in front of you: installation and diagnosis support for service teams, and product intelligence for the teams behind the product.",
+        "description": "AI agents grounded in live heat pump data: installation and diagnosis support for service teams, and insights for the teams behind the product.",
         "bullets": [
-          "Installation and problem-diagnosis agents for service teams",
-          "Answers grounded in real-time device data",
-          "Product intelligence for sales, marketing, and R&D"
+          "Installation and diagnosis agents for service teams",
+          "Answers based on the heat pump's own live data",
+          "Product intelligence for sales, marketing, and product teams"
         ]
       },
       "fleet": {
         "title": "Fleet analysis",
-        "description": "See the forest as well as the trees: performance across your whole fleet analysed, with insights that guide service, investment, and product decisions.",
+        "description": "Performance across your fleet analysed, down to the indivdual heat pump, with insights that guide service, investment, and product decisions.",
         "bullets": [
-          "Portfolio-wide performance benchmarks",
+          "Performance compared across your entire protfolio",
           "Trends per brand, model, and building type",
           "Insights for service planning and R&D"
         ]
@@ -204,9 +204,9 @@
       "description": "We're building the intelligence that unlocks the full potential of heat pumps. Meet the team in Utrecht."
     },
     "mission": {
-      "title": "Sustainable heating simplified",
+      "title": "Smart heating simplified",
       "paragraphs": [
-        "We founded Go Be Smart with a simple belief: heat pumps are essential to the energy transition and can only deliver real impact when performing at their best.",
+        "We founded Go be Smart with a simple belief: heat pumps are essential to the energy transition and can only deliver real impact when performing at their best.",
         "Today, that is too often not the case. Heat pumps are installed and then largely forgotten, with limited commissioning and little insight into actual performance. The result? Wasted energy, problems that go unnoticed, and troubleshooting that becomes unnecessarily complex and expensive. Ultimately, this undermines confidence in heat pumps, even when the technology itself isn’t the problem.",
         "Our mission? To make every heat pump perform.",
         "By making performance transparent, problems visible and optimisation easy, we help turn heat pumps into what heat pumps should be: efficient, reliable and scalable solutions for sustainable heating."

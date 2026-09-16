@@ -13,8 +13,8 @@
       "exploreProduct": "Bekijk het product"
     },
     "closing": {
-      "title": "Laat warmtepompen werken",
-      "description": "Benieuwd wat Go be Smart voor jouw warmtepompen kan betekenen? Plan een demo."
+      "title": "Laat je warmtepompen presteren",
+      "description": "Benieuwd wat Go be Smart voor jouw warmtepompen kan betekenen?"
     },
     "footer": {
       "navigation": "Navigatie",
@@ -50,7 +50,7 @@
       "description": "Hét platform voor warmtepompbeheer, met de intelligentie ingebouwd: probleemdetectie, onderhoudsmanagement, automatische inbedrijfstelling en slimme sturing. Lagere onderhoudskosten, betere prestaties."
     },
     "hero": {
-      "title": "Gezonde warmtepompen, blije bewoners",
+      "title": "Geautomatiseerd warmtepompbeheer",
       "description": "Go be Smart houdt elke warmtepomp goed afgesteld, detecteert problemen voordat iemand iets opmerkt, en maakt van onderhoud een plan.",
       "cards": {
         "alert": "Lage waterdruk",
@@ -118,51 +118,51 @@
     },
     "hero": {
       "title": "De slimste manier om warmtepompen te beheren",
-      "description": "Eén platform voor al je warmtepompen, met de intelligentie ingebouwd. Go be Smart verbindt met je apparaten en zet live data om in actie: instellingen op afstand, problemen vroeg gedetecteerd en gediagnosticeerd, onderhoud gepland voordat iemand belt. Wij maken ze slim; jij krijgt warmtepompen die gewoon werken."
+      "description": "Eén intelligent platform voor al je warmtepompen, ongeacht het merk. Go be Smart koppelt aan je installaties en zet live data om in actie: automatische inbedrijfstelling, problemen vroeg gediagnosticeerd, onderhoud gepland nog voordat iemand belt. Meer overzicht, sneller resultaat, lagere kosten."
     },
     "features": {
       "commissioning": {
         "title": "Automatische inbedrijfstelling",
-        "description": "Warmtepomp automatisch op afstand ingesteld bij installatie, en doorlopend geoptimaliseerd wanneer nodig. Geen tweede bezoek om de instellingen goed te krijgen.",
+        "description": "Warmtepompen automatisch op afstand inbedrijfgesteld en doorlopend geoptimaliseerd. Geen tweede bezoek meer om de instellingen bij te stellen.",
         "bullets": [
-          "Inbedrijfstelling op afstand",
-          "Continue herafstemming als omstandigheden veranderen",
+          "Instellingen op afstand aanpassen",
+          "Suggesties voor betere prestaties ",
           "Instellingshistorie per apparaat"
         ]
       },
       "monitoring": {
         "title": "Probleemdetectie & onderhoud",
-        "description": "Live prestatiedata van je hele portfolio, problemen gedetecteerd voordat iemand iets merkt, en onderhoud omgezet in een plan: wanneer waarheen en wat te doen.",
+        "description": "Live prestatiedata van al je warmtepompen, problemen gedetecteerd voordat iemand iets merkt, en onderhoud omgezet in een helder plan.",
         "bullets": [
-          "Volledig portfolio-overzicht met tickets en locaties",
+          "Volledig overzicht met tickets en locaties",
           "Automatische probleemdetectie en diagnose",
-          "Onderhoudsplanning: juiste bezoek, juiste onderdelen, in één keer raak"
+          "Onderhoudsplanning: juiste bezoek, juiste onderdelen, in één keer opgelost"
         ]
       },
       "control": {
         "title": "Slimme sturing",
-        "description": "Stuur warmtepompen op energieprijzen, capaciteitstarieven en verbruik van eigen zonnestroom.",
+        "description": "Bespaar op energiekosten en verlaag je CO2 uitstoot zonder in te leveren op comfort.",
         "bullets": [
           "Optimalisatie op dynamische prijzen en capaciteitstarieven",
-          "Verbruik van zelf opgewekte zonnestroom",
+          "Maximaal gebruik van zelf opgewekte zonnestroom",
           "Voorkom netcongestie en verlaag piekbelasting"
         ]
       },
       "ai": {
         "title": "AI-ondersteuning",
-        "description": "AI-agents gebaseerd op de live data van precies het apparaat waar je naar kijkt: installatie- en diagnosehulp voor serviceteams, en productintelligentie voor de teams achter het product.",
+        "description": "AI-agents die werken met live warmtepompdata: ondersteuning bij installatie- en diagnose voor serviceteams, en inzichten voor de teams achter het product.",
         "bullets": [
-          "Installatie- en diagnoseagents voor serviceteams",
-          "Antwoorden op basis van realtime apparaatdata",
-          "Productintelligentie voor sales, marketing en R&D"
+          "AI-agents voor installatie en diagnose",
+          "Antwoorden op basis van live data uit de warmtepomp zelf",
+          "Inzichten voor sales, marketing en productontwikkeling"
         ]
       },
       "fleet": {
         "title": "Portfolio-analyse",
-        "description": "Zie het bos én de bomen: prestaties van je hele portfolio geanalyseerd, met inzichten die service-, investerings- en productbeslissingen sturen.",
+        "description": "Prestaties van je hele portfolio geanalyseerd, tot op de individuele warmtepomp, met inzichten die service-, investerings- en productbeslissingen sturen.",
         "bullets": [
-          "Prestatiebenchmarks over de hele portefeuille",
-          "Trends per merk, model en gebouwtype",
+          "Prestatiebenchmarks over je hele portefeuille",
+          "Trends per merk, model en woningtype",
           "Inzichten voor serviceplanning en R&D"
         ]
       }
@@ -184,7 +184,7 @@
         },
         "servicing": {
           "question": "Hoe weten jullie dat een warmtepomp onderhoud nodig heeft?",
-          "answer": "We combineren het monitoren van storingscodes met door experts gevalideerde regels en automatische anomaliedetectie. Voor automatische detectie vergelijken we het gedrag van de warmtepomp met de eigen historie én met andere warmtepompen. Zo weten we wanneer een warmtepomp zich anders gaat gedragen, of afwijkt van gezonde apparaten in vergelijkbare omstandigheden."
+          "answer": "We combineren het monitoren van storingscodes met door experts gevalideerde regels en automatische anomaliedetectie. Voor automatische detectie vergelijken we het gedrag van de warmtepomp met de eigen historie en met andere warmtepompen. Zo weten we wanneer een warmtepomp zich anders gaat gedragen, of afwijkt van gezonde apparaten in vergelijkbare omstandigheden."
         },
         "settings": {
           "question": "Hoe bepalen jullie de optimale instellingen?",
@@ -204,7 +204,7 @@
       "description": "Wij bouwen de intelligentie die het volledige potentieel van warmtepompen ontsluit. Ontmoet het team in Utrecht."
     },
     "mission": {
-      "title": "Makkelijker duurzaam verwarmen",
+      "title": "Slimmer duurzaam verwarmen",
       "paragraphs": [
         "We hebben Go be Smart opgericht vanuit een simpele overtuiging: warmtepompen zijn onmisbaar voor de energietransitie en maken pas echt impact als ze optimaal presteren.",
         "Vandaag de dag is dat te vaak niet het geval. Warmtepompen worden geïnstalleerd en daarna grotendeels vergeten, met een beperkte inbedrijfstelling en weinig inzicht in hoe ze werkelijk presteren. Daardoor wordt energie verspild, worden problemen te laat ontdekt, en wordt het oplossen ervan frustrerend en duur. Uiteindelijk ondermijnt dit het vertrouwen in warmtepompen, ook al is er met de techniek zelf niets mis.",
