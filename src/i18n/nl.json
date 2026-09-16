@@ -101,12 +101,12 @@
         "platform": {
           "name": "Platform",
           "tagline": "Direct aan de slag",
-          "description": "Alle features in een enkel platform voor zorgeloos warmtepompbeheer. Behoud controle over je portfolio en zorg dat bewoners tevreden blijven. White label toepassingen en custom feature ontwikkeling mogelijk in overleg."
+          "description": "Alle features in een enkel platform voor zorgeloos warmtepompbeheer. Behoud controle over je portfolio en zorg dat bewoners tevreden blijven. White label toepassingen en custom feature ontwikkeling zijn in overleg mogelijk."
         },
         "custom": {
           "name": "Maatwerk",
           "tagline": "Op jouw voorwaarden",
-          "description": "Warmtepompbeheer zonder zelf naar een platform te kijken? Of ben je juist geïnteresseerd in specifieke features? We zetten een samenwerking op die past bij jou en je organisatie."
+          "description": "Warmtepompbeheer zonder zelf naar een platform te kijken? Of ben je juist geïnteresseerd in specifieke features? We zetten een samenwerking op die past bij jouw organisatie."
         }
       }
     }
@@ -141,7 +141,7 @@
       },
       "control": {
         "title": "Slimme sturing",
-        "description": "Bespaar op energiekosten en verlaag je CO2 uitstoot zonder in te leveren op comfort.",
+        "description": "Bespaar op energiekosten en verlaag je CO<sub>2</sub> uitstoot zonder in te leveren op comfort.",
         "bullets": [
           "Optimalisatie op dynamische prijzen en capaciteitstarieven",
           "Maximaal gebruik van zelf opgewekte zonnestroom",
@@ -216,9 +216,9 @@
     "team": {
       "title": "Het team",
       "descriptions": {
-        "keje": "Onze data- & ML-expert. Het liefst besteedt hij zijn tijd aan het bouwen van IoT-oplossingen. Je kan Keje midden in de nacht wakker maken om over warmtepompen te praten.",
-        "charlie": "Met ervaring in zowel marketing als sales wil deze innovatie-expert nu vooral echte oplossingen bouwen die bijdragen aan een duurzamer energiesysteem.",
-        "age": "Abstracte problemen oplossen is wat hem drijft. Na zijn PhD in theoretische biofysica heeft hij zich nu ondergedompeld in de wereld van moderne software."
+        "keje": "Keje heeft uitgebreide ervaring in data, machine learning en AI. Binnen Go be Smart richt hij zich daarnaast op IoT en connectivity: de schakel tussen warmtepomp en platform. Als echte warmtepompfanaat begrijpt hij precies wat er onder de motorkap gebeurt.",
+        "charlie": "Charlie is verantwoordelijk voor innovatie en business development. Hij vertaalt technologie naar oplossingen die werken voor klanten en partners, en is het eerste aanspreekpunt voor nieuwe samenwerkingen:",
+        "age": "Age is gepromoveerd in de theoretische biofysica. Zijn expertise in computationele simulaties en wiskundige modellen gebruikt hij nu om slimme softwareoplossingen te bouwen die het gedrag van warmtepompen voorspelbaar maken."
       }
     }
   },

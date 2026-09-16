@@ -101,12 +101,12 @@
         "platform": {
           "name": "Platform",
           "tagline": "Ready to go",
-          "description": "All features in a single platform to make heat pump asset management painless. Keep control over your portfolio and ensure residents remain happy. White label applications and custom feature development possible upon request."
+          "description": "All features in a single platform to make heat pump asset management painless. Keep control over your portfolio and ensure residents remain comfortable and satisfied. White label applications and custom feature development are possible upon request."
         },
         "custom": {
           "name": "Custom",
           "tagline": "On your terms",
-          "description": "Want heat pump asset management without looking at a platform yourself? Or interested in specific features only? We'll set up an arrangement that works for you and your company."
+          "description": "Want heat pump asset management without looking at a platform yourself? Or interested in specific features only? We'll set up an arrangement that works for your company."
         }
       }
     }
@@ -216,9 +216,9 @@
     "team": {
       "title": "The team",
       "descriptions": {
-        "keje": "Our data & ML expert. He prefers to spend his time building IoT solutions. You can wake up Keje in the middle of the night to talk about heat pumps.",
-        "charlie": "Versed in marketing and sales, this innovation expert now wants to build real solutions contributing to a more sustainable energy system.",
-        "age": "Solving abstract problems is what makes Age tick. After his PhD in theoretical biophysics, he has now immersed himself in the world of modern software."
+        "keje": "Keje has extensive experience in data, machine learning and AI. At Go be Smart, he also focuses on IoT and connectivity: the link between heat pump and platform. As a true heat pump enthusiast, he understands exactly what's going on under the hood.",
+        "charlie": "Charlie leads innovation and business development. He translates technology into solutions that work for customers and partners, and is the first point of contact for new partnerships:",
+        "age": "Age holds a PhD in theoretical biophysics. He now applies his expertise in computational simulations and mathematical models to build smart software solutions that make heat pump behaviour predictable."
       }
     }
   },

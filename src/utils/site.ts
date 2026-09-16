@@ -1,6 +1,8 @@
 // Site-wide constants. BOOK_DEMO_URL is only the no-JS fallback href on
 // "Book a demo" buttons — with JS they open the DemoFormModal instead.
 export const CONTACT_EMAIL = 'info@gobesmart.nl';
+// Fill in as displayed, e.g. '+31 30 123 45 67'. Left empty, the phone line is not rendered.
+export const CONTACT_PHONE = '+31 6 82 72 65 22';
 export const BOOK_DEMO_URL = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Demo request')}`;
 export const LINKEDIN_COMPANY_URL = 'https://www.linkedin.com/company/go-be-smart/';
 

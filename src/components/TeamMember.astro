@@ -7,12 +7,17 @@ interface Props {
 	image: ImageMetadata;
 	description: string;
 	linkedinUrl: string;
+	/** Optional phone number, rendered as a tel: link after the description */
+	phone?: string;
 	revealDelay?: number;
 	/** object-position for the circular crop, e.g. '50% 35%' — tune per photo so heads align */
 	imagePosition?: string;
 }
 
-const { name, image, description, linkedinUrl, revealDelay = 0, imagePosition = '50% 50%' } = Astro.props;
+const { name, image, description, linkedinUrl, phone, revealDelay = 0, imagePosition = '50% 50%' } = Astro.props;
+const phoneHref = phone ? `tel:${phone.replace(/[^\d+]/g, '')}` : undefined;
+// Non-breaking spaces so the number never wraps mid-way
+const phoneLabel = phone?.replace(/ /g, '\u00a0');
 ---
 
 <div
@@ -31,7 +36,17 @@ const { name, image, description, linkedinUrl, revealDelay = 0, imagePosition = 
 		loading="lazy"
 	/>
 	<h3 class="mt-6 text-xl font-bold text-foreground">{name}</h3>
-	<p class="mt-2 max-w-56 flex-grow text-sm leading-relaxed text-muted-foreground">{description}</p>
+	<p class="mt-2 max-w-56 flex-grow text-sm leading-relaxed text-muted-foreground">
+		{description}
+		{phone && (
+			<>
+				{' '}
+				<a href={phoneHref} class="whitespace-nowrap font-medium text-foreground transition-colors hover:text-brand-sky">
+					{phoneLabel}
+				</a>
+			</>
+		)}
+	</p>
 	<a
 		href={linkedinUrl}
 		target="_blank"

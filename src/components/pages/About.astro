@@ -6,7 +6,7 @@ import TeamMember from '../TeamMember.astro';
 import ClosingCta from '../sections/shared/ClosingCta.astro';
 import { Image } from 'astro:assets';
 import { getTranslation, getListTranslation, type Locale } from '../../utils/i18n';
-import { TEAM_LINKEDIN } from '../../utils/site';
+import { TEAM_LINKEDIN, CONTACT_PHONE } from '../../utils/site';
 import kejeImage from '../../assets/team/keje.jpg';
 import charlieImage from '../../assets/team/charlie.jpg';
 import ageImage from '../../assets/team/age.jpg';
@@ -24,7 +24,7 @@ const missionParagraphs = tList('about.mission.paragraphs');
 
 const team = [
 	{ name: 'Keje Sinnige', image: kejeImage, key: 'keje', linkedin: TEAM_LINKEDIN.keje, imagePosition: '50% 29%' },
-	{ name: 'Charlie Zinken', image: charlieImage, key: 'charlie', linkedin: TEAM_LINKEDIN.charlie, imagePosition: '50% 50%' },
+	{ name: 'Charlie Zinken', image: charlieImage, key: 'charlie', linkedin: TEAM_LINKEDIN.charlie, phone: CONTACT_PHONE, imagePosition: '50% 50%' },
 	{ name: 'Age Tjalma', image: ageImage, key: 'age', linkedin: TEAM_LINKEDIN.age, imagePosition: '50% 50%' },
 ];
 ---
@@ -70,6 +70,7 @@ const team = [
 					image={member.image}
 					description={t(`about.team.descriptions.${member.key}`)}
 					linkedinUrl={member.linkedin}
+					phone={member.phone}
 					revealDelay={i * 120}
 					imagePosition={member.imagePosition}
 				/>
