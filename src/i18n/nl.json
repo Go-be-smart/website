@@ -172,15 +172,15 @@
       "items": {
         "connect": {
           "question": "Hoe verbinden jullie met mijn warmtepompen?",
-          "answer": "We verbinden apparaten via de cloud-API van de fabrikant of rechtstreeks via onze eigen hardware-gateway. Onze gateway is compatibel met alle warmtepompen op basis van Modbus, en we werken aan bredere connectiviteit. De cloudroute vereist geen hardware en geen bezoek ter plaatse; de hardwareroute maakt volledige fabrikant-onafhankelijke sturing mogelijk. Samen bepalen we welke route het beste past bij jouw situatie."
+          "answer": "We verbinden apparaten via de cloud-API van de fabrikant of rechtstreeks via een hardware-gateway. De gateway is compatibel met alle warmtepompen op basis van Modbus. De cloudroute vereist geen hardware en geen bezoek ter plaatse; de hardwareroute maakt volledige fabrikant-onafhankelijke sturing mogelijk. Samen bepalen we welke route het beste past bij jouw situatie."
         },
         "brands": {
           "question": "Welke merken kunnen jullie koppelen?",
-          "answer": "We hebben op dit moment live koppelingen met apparaten van Nibe, Quatt, Weheat, Daikin en Panasonic. Met onze gateway is daarnaast vrijwel elke warmtepomp op basis van Modbus eenvoudig aan te sluiten. Denk aan Remeha, Itho Daalderop, Mitsubishi Electric, Nefit Bosch, Toshiba, Stiebel Eltron, LG, Triple Solar, ACOND en Domusa Teknik. Staat jouw merk er niet tussen? Grote kans dat we toch een manier vinden. Neem contact op om de mogelijkheden te bespreken."
+          "answer": "We hebben op dit moment live koppelingen met apparaten van Nibe, Weheat, Daikin, Panasonic, Itho Daalderop en Alpha Innotec. Via de gateway zijn andere warmtepompen die via Modbus communiceren eenvoudig aan te sluiten. We werken verder aan koppelingen met warmtepompen van Mitsubishi, Remeha, Intergas, Bosch, Vaillant, Inventum en Midea. Staat jouw merk er niet tussen? Grote kans dat we toch een manier vinden om hem te koppelen. Neem contact op om de mogelijkheden te bespreken."
         },
         "residents": {
           "question": "Wat merken bewoners ervan?",
-          "answer": "Bijna niets. Verbinden we via de hardware-gateway, dan is er één bezoek nodig om die te installeren. Daarna merken bewoners alleen een comfortabeler huis en een lagere energierekening. Ook met slimme sturing actief staat comfort altijd voorop. Wil je bewoners op de hoogte houden? We bieden gepersonaliseerde rapporten over de prestaties van hun warmtepomp."
+          "answer": "Als we via de hardware-gateway verbinden is er één bezoek nodig om die te installeren. Als we via cloud verbinden kan het zijn dat een bewoner toestemming moet geven in de fabrikantapp. Daarna merken bewoners alleen een comfortabeler huis en een lagere energierekening. Ook met slimme sturing actief staat comfort altijd voorop. Wil je bewoners op de hoogte houden? We bieden gepersonaliseerde rapporten over de prestaties van hun warmtepomp."
         },
         "servicing": {
           "question": "Hoe weten jullie dat een warmtepomp onderhoud nodig heeft?",

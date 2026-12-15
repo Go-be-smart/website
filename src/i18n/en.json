@@ -172,15 +172,15 @@
       "items": {
         "connect": {
           "question": "How do you connect to my heat pumps?",
-          "answer": "We connect devices either via the manufacturer’s cloud API, or directly via our own hardware gateway. Our gateway is currently compatible with all Modbus-based heat pumps and we are working to extend its connectivity. The cloud route requires no hardware and no site visit, while the hardware route enables full and manufacturer-independent control. We will decide together which route works best for your use case."
+          "answer": "We connect devices either via the manufacturer’s cloud API, or directly via a hardware gateway. The gateway is compatible with all Modbus-based heat pumps. The cloud route requires no hardware and no site visit, while the hardware route enables full and manufacturer-independent control. We will decide together which route works best for your use case."
         },
         "brands": {
           "question": "What brands can you connect?",
-          "answer": "We currently have live connections with Nibe, Quatt, Weheat, Daikin, and Panasonic devices. Our gateway typically also allows easy setup with any other Modbus-based heat pump. This includes Remeha, Itho Daalderop, Mitsubishi Electric, Nefit Bosch, Toshiba, Stiebel Eltron, LG, Triple Solar, ACOND, Domusa Teknik. Your brand not mentioned? Chances are we can still find a way to connect. Contact us to discuss the possibilities."
+          "answer": "We currently have live connections with Nibe, Weheat, Daikin, Panasonic, Itho Daalderop and Alpha Innotec devices. The gateway allows easy setup with any other Modbus-based heat pump. We are actively working on connections with Mitsubishi, Remeha, Intergas, Bosch, Vaillant, Inventum and Midea devices. Your brand not mentioned? Chances are we can still find a way to connect. Contact us to discuss the possibilities."
         },
         "residents": {
           "question": "What will residents notice?",
-          "answer": "Almost nothing. If we connect via the hardware gateway, one site visit is needed to install it. After that, residents only notice a more comfortable home and a lower energy bill. Even with smart control activated, comfort always comes first. Want to keep residents informed? We offer personalised reports on their heat pump’s performance."
+          "answer": "If we connect via the hardware gateway, one site visit is needed to install it. If we connect via the cloud, residents may need to give permission in the manufacturer's app. After that, residents only notice a more comfortable home and a lower energy bill. Even with smart control activated, comfort always comes first. Want to keep residents informed? We offer personalised reports on their heat pump’s performance."
         },
         "servicing": {
           "question": "How do you know a heat pump needs servicing?",
